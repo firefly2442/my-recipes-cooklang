@@ -1,5 +1,7 @@
-default_units = true
+default_units = false
 warnings_as_errors = false
 recipe_ref_check = true
 max_depth = 10
-extensions = "all"
+# use all extensions except `ADVANCED_UNITS`
+# `ADVANCED_UNITS` doesn't recognize `hours`
+extensions = "COMPONENT_MODIFIERS | COMPONENT_ALIAS | MODES | INLINE_QUANTITIES | RANGE_VALUES | TIMER_REQUIRES_TIME | INTERMEDIATE_PREPARATIONS"
